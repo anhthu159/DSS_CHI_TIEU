@@ -66,7 +66,7 @@ def _fallback_predict(total_expense: float, budget: float, expense_count: int) -
 
     if risk_level in ["Rất cao", "Cao"]:
         message = "AI nhận thấy nguy cơ vượt ngân sách ở mức cao."
-        advice = "Nên ưu tiên giảm các khoản Giải trí và Mua sắm, đồng thời kiểm soát các khoản phát sinh ngắn hạn."
+        advice = "Nên ưu tiên giảm các khoản Giải trí và Chi phí khác, đồng thời kiểm soát các khoản phát sinh ngắn hạn."
     elif risk_level == "Trung bình":
         message = "AI nhận thấy ngân sách đang chịu áp lực ở mức trung bình."
         advice = "Nên theo dõi chặt nhóm chi linh hoạt và hạn chế phát sinh thêm trong thời gian tới."
